@@ -1,5 +1,6 @@
 # Workflow v2 Notes
 
+### data directory structure outline
 * Species/Reference (eg: AgamP4)
   * Sample ID
     * combined
