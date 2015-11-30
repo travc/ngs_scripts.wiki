@@ -1,1 +1,16 @@
 # Workflow v2 Notes
+
+* Species/Reference (eg: AgamP4)
+  * Sample ID
+    * combined
+      * combined.bam (and .bai) created from merging all Seq-Runs
+      * QC on combined.bam
+      * calling = Single-sample variant calling
+  * Seq-Run #1 (by run ID, eg: BM-cyp1_MOPTI-DNA_Miseq_PE250-01 or YL-GF-09)
+    * trimmed FASTA [link to archive]
+    * mapping to reference intermediate files
+    * realigned.bam (and .bai)
+    * QC on realigned.bam
+  * Seq-Run #2
+    * (same structure as Seq-Run #1)
+  * … (more Seq-Runs)
