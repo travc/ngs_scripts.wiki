@@ -8,7 +8,10 @@
       * QC on combined.bam
       * calling = Single-sample variant calling
   * Seq-Run #1 (by run ID, eg: BM-cyp1_MOPTI-DNA_Miseq_PE250-01 or YL-GF-09)
-    * trimmed FASTA [link to archive]
+    * metadata file containing: Adapters used, ...
+    * FASTA
+      * raw FASTA [link to archive]
+      * trimmed FASTA
     * mapping to reference intermediate files
     * realigned.bam (and .bai)
     * QC on realigned.bam
